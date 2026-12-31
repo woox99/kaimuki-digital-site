@@ -6,8 +6,8 @@
   "scripts": {
     "build-css": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
     "watch": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
-    "build": "eleventy",
-    "start": "eleventy --serve"
+    "build": "npm run build-css && eleventy",
+    "start": "npm run build-css && eleventy --serve"
   },
   "name": "kaimuki-digital-site",
   "version": "1.0.0",
